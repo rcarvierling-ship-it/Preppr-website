@@ -66,27 +66,17 @@ const Hero = () => {
                             className="relative z-10"
                         >
                             {/* Abstract Phone Shape for now */}
-                            <div className="w-[300px] h-[600px] bg-gray-900 rounded-[3rem] border-[8px] border-gray-800 mx-auto shadow-2xl relative overflow-hidden">
-                                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-gray-800 rounded-b-2xl z-20"></div>
-                                <div className="w-full h-full bg-white relative">
-                                    {/* Mock UI Content */}
-                                    <div className="p-6 pt-12 space-y-4">
-                                        <div className="h-8 w-2/3 bg-gray-100 rounded animate-pulse" />
-                                        <div className="space-y-3 pt-4">
-                                            <div className="h-32 bg-emerald-50 rounded-2xl border border-emerald-100 p-4">
-                                                <div className="h-4 w-1/2 bg-emerald-200/50 rounded mb-2" />
-                                                <div className="h-4 w-1/3 bg-emerald-200/30 rounded" />
-                                            </div>
-                                            <div className="h-32 bg-gray-50 rounded-2xl border border-gray-100 p-4">
-                                                <div className="h-4 w-1/2 bg-gray-200/50 rounded mb-2" />
-                                                <div className="h-4 w-1/3 bg-gray-200/30 rounded" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                    {/* Floating Action Button */}
-                                    <div className="absolute bottom-6 right-6 w-14 h-14 bg-emerald-500 rounded-full shadow-lg shadow-emerald-500/40 flex items-center justify-center text-white">
-                                        <ArrowRight size={24} />
-                                    </div>
+                            <div className="relative mx-auto border-gray-900 bg-gray-900 border-[14px] rounded-[2.5rem] h-[600px] w-[300px] shadow-xl overflow-hidden">
+                                <div className="h-[32px] w-[3px] bg-gray-800 absolute -start-[17px] top-[72px] rounded-s-lg"></div>
+                                <div className="h-[46px] w-[3px] bg-gray-800 absolute -start-[17px] top-[124px] rounded-s-lg"></div>
+                                <div className="h-[46px] w-[3px] bg-gray-800 absolute -start-[17px] top-[178px] rounded-s-lg"></div>
+                                <div className="h-[64px] w-[3px] bg-gray-800 absolute -end-[17px] top-[142px] rounded-e-lg"></div>
+                                <div className="rounded-[2rem] overflow-hidden w-full h-full bg-white">
+                                    <img
+                                        src="/assets/screenshots/dashboard.png"
+                                        alt="Preppr Dashboard"
+                                        className="w-full h-full object-cover"
+                                    />
                                 </div>
                             </div>
 

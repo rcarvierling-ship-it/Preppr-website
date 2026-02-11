@@ -52,79 +52,17 @@ const AppShowcase = () => {
                             className="relative z-10 w-full max-w-sm"
                         >
                             {/* Phone Mockup Frame */}
-                            <div className="bg-gray-900 rounded-[3rem] p-4 shadow-2xl border-[4px] border-gray-800">
-                                <div className="bg-white rounded-[2.5rem] overflow-hidden h-[600px] w-full relative">
-                                    {/* Status Bar */}
-                                    <div className="h-8 bg-white w-full absolute top-0 z-20 flex justify-between px-6 items-center">
-                                        <div className="text-xs font-bold">9:41</div>
-                                        <div className="flex gap-1">
-                                            <div className="w-4 h-2.5 bg-black rounded-sm" />
-                                            <div className="w-4 h-2.5 bg-black rounded-sm" />
-                                        </div>
-                                    </div>
-
-                                    {/* App Content */}
-                                    <div className="pt-12 px-6 h-full bg-gray-50 flex flex-col">
-                                        <div className="flex justify-between items-center mb-6">
-                                            <div>
-                                                <div className="text-sm text-gray-500">Good evening,</div>
-                                                <div className="text-xl font-bold">Alex</div>
-                                            </div>
-                                            <div className="w-10 h-10 bg-gray-200 rounded-full" />
-                                        </div>
-
-                                        {/* Weekly Plan Card */}
-                                        <div className="bg-emerald-500 text-white rounded-2xl p-6 shadow-lg shadow-emerald-500/20 mb-6">
-                                            <div className="flex justify-between items-start mb-4">
-                                                <div>
-                                                    <div className="text-emerald-100 text-sm font-medium mb-1">Tonight's Dinner</div>
-                                                    <div className="text-2xl font-bold">Lemon Herb Chicken</div>
-                                                </div>
-                                                <div className="bg-white/20 p-2 rounded-lg">
-                                                    <span className="text-xl">🍗</span>
-                                                </div>
-                                            </div>
-                                            <div className="flex gap-4 text-sm font-medium text-emerald-50">
-                                                <span className="flex items-center gap-1">⏱️ 30m</span>
-                                                <span className="flex items-center gap-1">🔥 450 kcal</span>
-                                            </div>
-                                        </div>
-
-                                        {/* Stats Grid */}
-                                        <div className="grid grid-cols-2 gap-4 mb-6">
-                                            <div className="bg-white p-4 rounded-2xl border border-gray-100">
-                                                <div className="text-2xl font-bold text-gray-900 mb-1">12</div>
-                                                <div className="text-sm text-gray-500">Recipes Saved</div>
-                                            </div>
-                                            <div className="bg-white p-4 rounded-2xl border border-gray-100">
-                                                <div className="text-2xl font-bold text-gray-900 mb-1">$45</div>
-                                                <div className="text-sm text-gray-500">Saved this week</div>
-                                            </div>
-                                        </div>
-
-                                        {/* Recent List */}
-                                        <div className="flex-1">
-                                            <div className="text-sm font-bold text-gray-900 mb-4">Your Pantry</div>
-                                            <div className="space-y-3">
-                                                {[1, 2, 3].map(i => (
-                                                    <div key={i} className="bg-white p-3 rounded-xl border border-gray-100 flex items-center gap-3">
-                                                        <div className="w-10 h-10 bg-gray-100 rounded-lg" />
-                                                        <div className="flex-1">
-                                                            <div className="h-4 w-24 bg-gray-200 rounded mb-1" />
-                                                            <div className="h-3 w-16 bg-gray-100 rounded" />
-                                                        </div>
-                                                    </div>
-                                                ))}
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    {/* Bottom Nav */}
-                                    <div className="absolute bottom-0 left-0 right-0 h-20 bg-white border-t border-gray-100 flex justify-around items-center px-6 pb-2">
-                                        {[1, 2, 3, 4].map(i => (
-                                            <div key={i} className={`w-6 h-6 rounded-full ${i === 1 ? 'bg-emerald-500' : 'bg-gray-300'}`} />
-                                        ))}
-                                    </div>
+                            <div className="relative mx-auto border-gray-900 bg-gray-900 border-[14px] rounded-[2.5rem] h-[600px] w-[300px] shadow-xl overflow-hidden">
+                                <div className="h-[32px] w-[3px] bg-gray-800 absolute -start-[17px] top-[72px] rounded-s-lg"></div>
+                                <div className="h-[46px] w-[3px] bg-gray-800 absolute -start-[17px] top-[124px] rounded-s-lg"></div>
+                                <div className="h-[46px] w-[3px] bg-gray-800 absolute -start-[17px] top-[178px] rounded-s-lg"></div>
+                                <div className="h-[64px] w-[3px] bg-gray-800 absolute -end-[17px] top-[142px] rounded-e-lg"></div>
+                                <div className="rounded-[2rem] overflow-hidden w-full h-full bg-white">
+                                    <img
+                                        src="/assets/screenshots/recipes.png"
+                                        alt="Preppr Recipes"
+                                        className="w-full h-full object-cover"
+                                    />
                                 </div>
                             </div>
                         </motion.div>
